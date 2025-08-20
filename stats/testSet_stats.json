@@ -1,0 +1,1119 @@
+JBMC version 6.5.0 (cbmc-6.5.0) 64-bit x86_64 linux
+Trying to load Java main class: Main
+Found Java main class: Main
+Java: added 2370 String or Class constant symbols
+Generating GOTO Program
+Running GOTO functions transformation passes
+Running with 16 object bits, 48 offset bits (default)
+Starting Bounded Model Checking
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Terrain.<clinit_wrapper> iteration 1
+Unwinding recursion java::Main.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig$Feeling.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig$Feeling.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig$Feeling.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig$Feeling.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig$Feeling.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig$Feeling.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig$Feeling.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig$Feeling.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig$Feeling.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig$Feeling.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig$Feeling.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig$Feeling.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelOrig$Feeling.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetIntArray:()[I.0 iteration 1 file Main.java line 60 function java::Main.nondetIntArray:()[I bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetIntArray:()[I.0 iteration 2 file Main.java line 60 function java::Main.nondetIntArray:()[I bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetIntArray:()[I.0 iteration 3 file Main.java line 60 function java::Main.nondetIntArray:()[I bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetIntArray:()[I.0 iteration 4 file Main.java line 60 function java::Main.nondetIntArray:()[I bytecode-index 14 thread 0
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding recursion java::LevelNew.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.0 iteration 1 file Main.java line 101 function java::Main.updated_check:(LLevelOrig;LLevelNew;)Z bytecode-index 28 thread 0
+Unwinding loop java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.0 iteration 2 file Main.java line 101 function java::Main.updated_check:(LLevelOrig;LLevelNew;)Z bytecode-index 28 thread 0
+Unwinding loop java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.0 iteration 3 file Main.java line 101 function java::Main.updated_check:(LLevelOrig;LLevelNew;)Z bytecode-index 28 thread 0
+Unwinding loop java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.0 iteration 4 file Main.java line 101 function java::Main.updated_check:(LLevelOrig;LLevelNew;)Z bytecode-index 28 thread 0
+Unwinding loop java::Main.check:(LLevelOrig;LLevelNew;)Z.0 iteration 1 file Main.java line 113 function java::Main.check:(LLevelOrig;LLevelNew;)Z bytecode-index 160 thread 0
+Unwinding loop java::Main.check:(LLevelOrig;LLevelNew;)Z.0 iteration 2 file Main.java line 113 function java::Main.check:(LLevelOrig;LLevelNew;)Z bytecode-index 160 thread 0
+Unwinding loop java::Main.check:(LLevelOrig;LLevelNew;)Z.0 iteration 3 file Main.java line 113 function java::Main.check:(LLevelOrig;LLevelNew;)Z bytecode-index 160 thread 0
+Unwinding loop java::Main.check:(LLevelOrig;LLevelNew;)Z.0 iteration 4 file Main.java line 113 function java::Main.check:(LLevelOrig;LLevelNew;)Z bytecode-index 160 thread 0
+Unwinding loop java::Main.nondetIntArray:()[I.0 iteration 1 file Main.java line 60 function java::Main.nondetIntArray:()[I bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetIntArray:()[I.0 iteration 2 file Main.java line 60 function java::Main.nondetIntArray:()[I bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetIntArray:()[I.0 iteration 3 file Main.java line 60 function java::Main.nondetIntArray:()[I bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetIntArray:()[I.0 iteration 4 file Main.java line 60 function java::Main.nondetIntArray:()[I bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 1 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 2 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 3 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.nondetBoolArray:()[Z.0 iteration 4 file Main.java line 52 function java::Main.nondetBoolArray:()[Z bytecode-index 14 thread 0
+Unwinding loop java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.0 iteration 1 file Main.java line 101 function java::Main.updated_check:(LLevelOrig;LLevelNew;)Z bytecode-index 28 thread 0
+Unwinding loop java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.0 iteration 2 file Main.java line 101 function java::Main.updated_check:(LLevelOrig;LLevelNew;)Z bytecode-index 28 thread 0
+Unwinding loop java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.0 iteration 3 file Main.java line 101 function java::Main.updated_check:(LLevelOrig;LLevelNew;)Z bytecode-index 28 thread 0
+Unwinding loop java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.0 iteration 4 file Main.java line 101 function java::Main.updated_check:(LLevelOrig;LLevelNew;)Z bytecode-index 28 thread 0
+Unwinding loop java::Main.check:(LLevelOrig;LLevelNew;)Z.0 iteration 1 file Main.java line 113 function java::Main.check:(LLevelOrig;LLevelNew;)Z bytecode-index 160 thread 0
+Unwinding loop java::Main.check:(LLevelOrig;LLevelNew;)Z.0 iteration 2 file Main.java line 113 function java::Main.check:(LLevelOrig;LLevelNew;)Z bytecode-index 160 thread 0
+Unwinding loop java::Main.check:(LLevelOrig;LLevelNew;)Z.0 iteration 3 file Main.java line 113 function java::Main.check:(LLevelOrig;LLevelNew;)Z bytecode-index 160 thread 0
+Unwinding loop java::Main.check:(LLevelOrig;LLevelNew;)Z.0 iteration 4 file Main.java line 113 function java::Main.check:(LLevelOrig;LLevelNew;)Z bytecode-index 160 thread 0
+Unwinding loop java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.0 iteration 1 file Main.java line 101 function java::Main.updated_check:(LLevelOrig;LLevelNew;)Z bytecode-index 28 thread 0
+Unwinding loop java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.0 iteration 2 file Main.java line 101 function java::Main.updated_check:(LLevelOrig;LLevelNew;)Z bytecode-index 28 thread 0
+Unwinding loop java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.0 iteration 3 file Main.java line 101 function java::Main.updated_check:(LLevelOrig;LLevelNew;)Z bytecode-index 28 thread 0
+Unwinding loop java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.0 iteration 4 file Main.java line 101 function java::Main.updated_check:(LLevelOrig;LLevelNew;)Z bytecode-index 28 thread 0
+Unwinding loop java::Main.check:(LLevelOrig;LLevelNew;)Z.0 iteration 1 file Main.java line 113 function java::Main.check:(LLevelOrig;LLevelNew;)Z bytecode-index 160 thread 0
+Unwinding loop java::Main.check:(LLevelOrig;LLevelNew;)Z.0 iteration 2 file Main.java line 113 function java::Main.check:(LLevelOrig;LLevelNew;)Z bytecode-index 160 thread 0
+Unwinding loop java::Main.check:(LLevelOrig;LLevelNew;)Z.0 iteration 3 file Main.java line 113 function java::Main.check:(LLevelOrig;LLevelNew;)Z bytecode-index 160 thread 0
+Unwinding loop java::Main.check:(LLevelOrig;LLevelNew;)Z.0 iteration 4 file Main.java line 113 function java::Main.check:(LLevelOrig;LLevelNew;)Z bytecode-index 160 thread 0
+aborting path on assume(false) at file Main.java line 41 function java::Main.testSet:()V bytecode-index 35 thread 0
+Runtime Symex: 1.35873s
+size of program expression: 9955 steps
+simple slicing removed 6 assignments
+Generated 2017 VCC(s), 37 remaining after simplification
+Runtime Postprocess Equation: 0.00161426s
+Passing problem to string refinement loop with MiniSAT 2.2.1 without simplifier
+converting SSA
+Runtime Convert SSA: 0.0553022s
+Running string refinement loop with MiniSAT 2.2.1 without simplifier
+56883 variables, 202169 clauses
+SAT checker: instance is UNSATISFIABLE
+BV-Refinement: got UNSAT, and the proof passes => UNSAT
+Total iterations: 1
+Runtime Solver: 0.993779s
+Runtime decision procedure: 1.04964s
+
+** Results:
+[array-create-negative-size.1] Array size should be >= 0: SUCCESS
+[array-create-negative-size.2] Array size should be >= 0: SUCCESS
+[array-create-negative-size.3] Array size should be >= 0: SUCCESS
+[array-create-negative-size.4] Array size should be >= 0: SUCCESS
+[array-create-negative-size.5] Array size should be >= 0: SUCCESS
+[array-create-negative-size.6] Array size should be >= 0: SUCCESS
+[array-create-negative-size.7] Array size should be >= 0: SUCCESS
+[array-create-negative-size.8] Array size should be >= 0: SUCCESS
+[array-create-negative-size.9] Array size should be >= 0: SUCCESS
+function java::LevelNew.set:(II)V
+[java::LevelNew.set:(II)V.1] assertion: SUCCESS
+[java::LevelNew.set:(II)V.2] assertion: SUCCESS
+[java::LevelNew.set:(II)V.3] assertion: SUCCESS
+[java::LevelNew.set:(II)V.4] assertion: SUCCESS
+[java::LevelNew.set:(II)V.5] assertion: SUCCESS
+[java::LevelNew.set:(II)V.6] assertion: SUCCESS
+[java::LevelNew.set:(II)V.7] assertion: SUCCESS
+[java::LevelNew.set:(II)V.8] assertion: SUCCESS
+[java::LevelNew.set:(II)V.9] assertion: SUCCESS
+[java::LevelNew.set:(II)V.10] assertion: SUCCESS
+[java::LevelNew.set:(II)V.11] assertion: SUCCESS
+[java::LevelNew.set:(II)V.12] assertion: SUCCESS
+[java::LevelNew.set:(II)V.13] assertion: SUCCESS
+[java::LevelNew.set:(II)V.14] assertion: SUCCESS
+
+function java::Main.check:(LLevelOrig;LLevelNew;)Z
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.1] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.2] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.3] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.4] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.5] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.6] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.7] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.8] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.9] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.10] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.11] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.12] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.13] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.14] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.15] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.16] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.17] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.18] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.19] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.20] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.21] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.22] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.23] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.24] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.25] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.26] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.27] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.28] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.29] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.30] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.31] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.32] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.33] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.34] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.35] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.36] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.37] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.38] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.39] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.40] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.41] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.42] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.43] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.44] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.45] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.46] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.47] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.48] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.49] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.50] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.51] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.52] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.53] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.54] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.55] assertion: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.56] assertion: SUCCESS
+
+LevelNew.java function java::LevelNew.<clinit>:()V
+[java::LevelNew.<clinit>:()V.array-create-negative-size.1] line 28 Array size should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.1] line 28 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.2] line 28 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.3] line 28 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.4] line 28 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.1] line 28 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.2] line 28 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.3] line 28 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.4] line 28 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.1] line 28 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.2] line 28 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.3] line 28 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.4] line 28 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.array-create-negative-size.2] line 29 Array size should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.5] line 29 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.6] line 29 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.7] line 29 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.8] line 29 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.9] line 29 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.10] line 29 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.11] line 29 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.12] line 29 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.5] line 29 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.6] line 29 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.7] line 29 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.8] line 29 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.9] line 29 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.10] line 29 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.11] line 29 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.12] line 29 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.5] line 29 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.6] line 29 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.7] line 29 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.8] line 29 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.9] line 29 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.10] line 29 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.11] line 29 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.12] line 29 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.array-create-negative-size.3] line 30 Array size should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.13] line 30 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.14] line 30 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.15] line 30 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.16] line 30 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.17] line 30 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.18] line 30 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.19] line 30 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.20] line 30 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-high.21] line 30 Array index should be < length: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.13] line 30 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.14] line 30 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.15] line 30 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.16] line 30 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.17] line 30 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.18] line 30 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.19] line 30 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.20] line 30 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-index-out-of-bounds-low.21] line 30 Array index should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.13] line 30 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.14] line 30 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.15] line 30 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.16] line 30 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.17] line 30 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.18] line 30 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.19] line 30 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.20] line 30 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.null-pointer-exception.21] line 30 Null pointer check: SUCCESS
+[java::LevelNew.<clinit>:()V.array-create-negative-size.4] line 40 Array size should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-create-negative-size.5] line 41 Array size should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-create-negative-size.6] line 42 Array size should be >= 0: SUCCESS
+[java::LevelNew.<clinit>:()V.array-create-negative-size.7] line 44 Array size should be >= 0: SUCCESS
+
+LevelNew.java function java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V
+[java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V.null-pointer-exception.2] line 56 Null pointer check: SUCCESS
+[java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V.null-pointer-exception.3] line 59 Null pointer check: SUCCESS
+[java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V.null-pointer-exception.4] line 60 Null pointer check: SUCCESS
+[java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V.null-pointer-exception.1] line 90 Null pointer check: SUCCESS
+[java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V.null-pointer-exception.5] line 91 Null pointer check: SUCCESS
+[java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V.null-pointer-exception.6] line 92 Null pointer check: SUCCESS
+[java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V.null-pointer-exception.7] line 93 Null pointer check: SUCCESS
+[java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V.null-pointer-exception.8] line 94 Null pointer check: SUCCESS
+[java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V.null-pointer-exception.9] line 95 Null pointer check: SUCCESS
+[java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V.null-pointer-exception.10] line 96 Null pointer check: SUCCESS
+[java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V.null-pointer-exception.11] line 97 Null pointer check: SUCCESS
+[java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V.null-pointer-exception.12] line 98 Null pointer check: SUCCESS
+[java::LevelNew.<init>:([I[Z[Z[Z[Z[Z[Z[Z[Z[Z)V.null-pointer-exception.13] line 99 Null pointer check: SUCCESS
+
+LevelNew.java function java::LevelNew.set:(II)V
+[java::LevelNew.set:(II)V.null-pointer-exception.1] line 184 Null pointer check: SUCCESS
+[java::LevelNew.set:(II)V.null-pointer-exception.2] line 184 Null pointer check: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-high.1] line 185 Array index should be < length: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-low.1] line 185 Array index should be >= 0: SUCCESS
+[java::LevelNew.set:(II)V.null-pointer-exception.3] line 185 Null pointer check: SUCCESS
+[java::LevelNew.set:(II)V.null-pointer-exception.4] line 185 Null pointer check: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-high.2] line 186 Array index should be < length: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-low.2] line 186 Array index should be >= 0: SUCCESS
+[java::LevelNew.set:(II)V.null-pointer-exception.5] line 186 Null pointer check: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-high.3] line 187 Array index should be < length: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-low.3] line 187 Array index should be >= 0: SUCCESS
+[java::LevelNew.set:(II)V.null-pointer-exception.6] line 187 Null pointer check: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-high.4] line 188 Array index should be < length: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-low.4] line 188 Array index should be >= 0: SUCCESS
+[java::LevelNew.set:(II)V.null-pointer-exception.7] line 188 Null pointer check: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-high.5] line 189 Array index should be < length: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-low.5] line 189 Array index should be >= 0: SUCCESS
+[java::LevelNew.set:(II)V.null-pointer-exception.8] line 189 Null pointer check: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-high.6] line 190 Array index should be < length: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-low.6] line 190 Array index should be >= 0: SUCCESS
+[java::LevelNew.set:(II)V.null-pointer-exception.9] line 190 Null pointer check: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-high.7] line 191 Array index should be < length: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-low.7] line 191 Array index should be >= 0: SUCCESS
+[java::LevelNew.set:(II)V.null-pointer-exception.10] line 191 Null pointer check: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-high.8] line 192 Array index should be < length: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-low.8] line 192 Array index should be >= 0: SUCCESS
+[java::LevelNew.set:(II)V.null-pointer-exception.11] line 192 Null pointer check: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-high.9] line 193 Array index should be < length: SUCCESS
+[java::LevelNew.set:(II)V.array-index-out-of-bounds-low.9] line 193 Array index should be >= 0: SUCCESS
+[java::LevelNew.set:(II)V.null-pointer-exception.12] line 193 Null pointer check: SUCCESS
+
+LevelOrig.java function java::LevelOrig$Feeling.<clinit>:()V
+[java::LevelOrig$Feeling.<clinit>:()V.array-create-negative-size.1] line 23 Array size should be >= 0: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.array-index-out-of-bounds-high.1] line 23 Array index should be < length: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.array-index-out-of-bounds-high.2] line 23 Array index should be < length: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.array-index-out-of-bounds-high.3] line 23 Array index should be < length: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.array-index-out-of-bounds-high.4] line 23 Array index should be < length: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.array-index-out-of-bounds-low.1] line 23 Array index should be >= 0: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.array-index-out-of-bounds-low.2] line 23 Array index should be >= 0: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.array-index-out-of-bounds-low.3] line 23 Array index should be >= 0: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.array-index-out-of-bounds-low.4] line 23 Array index should be >= 0: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.null-pointer-exception.5] line 23 Null pointer check: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.null-pointer-exception.6] line 23 Null pointer check: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.null-pointer-exception.7] line 23 Null pointer check: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.null-pointer-exception.8] line 23 Null pointer check: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.null-pointer-exception.1] line 24 Null pointer check: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.null-pointer-exception.2] line 25 Null pointer check: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.null-pointer-exception.3] line 26 Null pointer check: SUCCESS
+[java::LevelOrig$Feeling.<clinit>:()V.null-pointer-exception.4] line 27 Null pointer check: SUCCESS
+
+LevelOrig.java function java::LevelOrig$Feeling.<init>:(Ljava/lang/String;I)V
+[java::LevelOrig$Feeling.<init>:(Ljava/lang/String;I)V.null-pointer-exception.1] line 23 Null pointer check: SUCCESS
+
+LevelOrig.java function java::LevelOrig.<clinit>:()V
+[java::LevelOrig.<clinit>:()V.array-create-negative-size.1] line 34 Array size should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.1] line 34 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.2] line 34 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.3] line 34 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.4] line 34 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.1] line 34 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.2] line 34 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.3] line 34 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.4] line 34 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.1] line 34 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.2] line 34 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.3] line 34 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.4] line 34 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-create-negative-size.2] line 35 Array size should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.5] line 35 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.6] line 35 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.7] line 35 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.8] line 35 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.9] line 35 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.10] line 35 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.11] line 35 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.12] line 35 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.5] line 35 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.6] line 35 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.7] line 35 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.8] line 35 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.9] line 35 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.10] line 35 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.11] line 35 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.12] line 35 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.5] line 35 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.6] line 35 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.7] line 35 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.8] line 35 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.9] line 35 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.10] line 35 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.11] line 35 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.12] line 35 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-create-negative-size.3] line 36 Array size should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.13] line 36 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.14] line 36 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.15] line 36 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.16] line 36 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.17] line 36 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.18] line 36 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.19] line 36 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.20] line 36 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-high.21] line 36 Array index should be < length: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.13] line 36 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.14] line 36 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.15] line 36 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.16] line 36 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.17] line 36 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.18] line 36 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.19] line 36 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.20] line 36 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-index-out-of-bounds-low.21] line 36 Array index should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.13] line 36 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.14] line 36 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.15] line 36 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.16] line 36 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.17] line 36 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.18] line 36 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.19] line 36 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.20] line 36 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.null-pointer-exception.21] line 36 Null pointer check: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-create-negative-size.4] line 46 Array size should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-create-negative-size.5] line 47 Array size should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-create-negative-size.6] line 48 Array size should be >= 0: SUCCESS
+[java::LevelOrig.<clinit>:()V.array-create-negative-size.7] line 50 Array size should be >= 0: SUCCESS
+
+LevelOrig.java function java::LevelOrig.<init>:()V
+[java::LevelOrig.<init>:()V.null-pointer-exception.2] line 65 Null pointer check: SUCCESS
+[java::LevelOrig.<init>:()V.null-pointer-exception.3] line 68 Null pointer check: SUCCESS
+[java::LevelOrig.<init>:()V.null-pointer-exception.4] line 69 Null pointer check: SUCCESS
+[java::LevelOrig.<init>:()V.null-pointer-exception.1] line 84 Null pointer check: SUCCESS
+[java::LevelOrig.<init>:()V.array-create-negative-size.1] line 85 Array size should be >= 0: SUCCESS
+[java::LevelOrig.<init>:()V.null-pointer-exception.5] line 85 Null pointer check: SUCCESS
+
+LevelOrig.java function java::LevelOrig.set:(II)V
+[java::LevelOrig.set:(II)V.null-pointer-exception.1] line 189 Null pointer check: SUCCESS
+[java::LevelOrig.set:(II)V.null-pointer-exception.2] line 189 Null pointer check: SUCCESS
+[java::LevelOrig.set:(II)V.array-index-out-of-bounds-high.1] line 190 Array index should be < length: SUCCESS
+[java::LevelOrig.set:(II)V.array-index-out-of-bounds-low.1] line 190 Array index should be >= 0: SUCCESS
+[java::LevelOrig.set:(II)V.null-pointer-exception.3] line 190 Null pointer check: SUCCESS
+[java::LevelOrig.set:(II)V.null-pointer-exception.4] line 190 Null pointer check: SUCCESS
+
+Main.java function java::Main.<clinit>:()V
+[java::Main.<clinit>:()V.null-pointer-exception.1] line 3 Null pointer check: SUCCESS
+
+Main.java function java::Main.check:(LLevelOrig;LLevelNew;)Z
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.1] line 108 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.2] line 108 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.3] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.4] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.5] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.6] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.7] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.8] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.9] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.10] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.11] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.12] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.13] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.14] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.15] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.16] line 109 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.17] line 113 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.18] line 113 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.array-index-out-of-bounds-high.1] line 114 Array index should be < length: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.array-index-out-of-bounds-high.2] line 114 Array index should be < length: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.array-index-out-of-bounds-low.1] line 114 Array index should be >= 0: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.array-index-out-of-bounds-low.2] line 114 Array index should be >= 0: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.19] line 114 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.20] line 114 Null pointer check: SUCCESS
+[java::Main.check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.21] line 114 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetBoolArray:()[Z
+[java::Main.nondetBoolArray:()[Z.array-create-negative-size.1] line 51 Array size should be >= 0: SUCCESS
+[java::Main.nondetBoolArray:()[Z.null-pointer-exception.1] line 52 Null pointer check: SUCCESS
+[java::Main.nondetBoolArray:()[Z.array-index-out-of-bounds-high.1] line 53 Array index should be < length: SUCCESS
+[java::Main.nondetBoolArray:()[Z.array-index-out-of-bounds-low.1] line 53 Array index should be >= 0: SUCCESS
+[java::Main.nondetBoolArray:()[Z.null-pointer-exception.2] line 53 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetIntArray:()[I
+[java::Main.nondetIntArray:()[I.array-create-negative-size.1] line 59 Array size should be >= 0: SUCCESS
+[java::Main.nondetIntArray:()[I.null-pointer-exception.1] line 60 Null pointer check: SUCCESS
+[java::Main.nondetIntArray:()[I.array-index-out-of-bounds-high.1] line 61 Array index should be < length: SUCCESS
+[java::Main.nondetIntArray:()[I.array-index-out-of-bounds-low.1] line 61 Array index should be >= 0: SUCCESS
+[java::Main.nondetIntArray:()[I.null-pointer-exception.2] line 61 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetLevelNew:(I)LLevelNew;
+[java::Main.nondetLevelNew:(I)LLevelNew;.null-pointer-exception.1] line 91 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetLevelOrig:(I)LLevelOrig;
+[java::Main.nondetLevelOrig:(I)LLevelOrig;.null-pointer-exception.1] line 67 Null pointer check: SUCCESS
+[java::Main.nondetLevelOrig:(I)LLevelOrig;.null-pointer-exception.2] line 73 Null pointer check: SUCCESS
+
+Main.java function java::Main.testSet:()V
+[java::Main.testSet:()V.1] line 32 no uncaught exception: SUCCESS
+[java::Main.testSet:()V.null-pointer-exception.1] line 38 Null pointer check: SUCCESS
+[java::Main.testSet:()V.null-pointer-exception.2] line 40 Null pointer check: SUCCESS
+[java::Main.testSet:()V.assertion.1] line 41 assertion at file Main.java line 41 function java::Main.testSet:()V bytecode-index 35: SUCCESS
+[java::Main.testSet:()V.null-pointer-exception.3] line 41 Null pointer check: SUCCESS
+
+Main.java function java::Main.updated_check:(LLevelOrig;LLevelNew;)Z
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.1] line 100 Null pointer check: SUCCESS
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.2] line 100 Null pointer check: SUCCESS
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.3] line 100 Null pointer check: SUCCESS
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.4] line 100 Null pointer check: SUCCESS
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.5] line 101 Null pointer check: SUCCESS
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.6] line 101 Null pointer check: SUCCESS
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.array-index-out-of-bounds-high.1] line 102 Array index should be < length: SUCCESS
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.array-index-out-of-bounds-high.2] line 102 Array index should be < length: SUCCESS
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.array-index-out-of-bounds-low.1] line 102 Array index should be >= 0: SUCCESS
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.array-index-out-of-bounds-low.2] line 102 Array index should be >= 0: SUCCESS
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.7] line 102 Null pointer check: SUCCESS
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.8] line 102 Null pointer check: SUCCESS
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.9] line 102 Null pointer check: SUCCESS
+[java::Main.updated_check:(LLevelOrig;LLevelNew;)Z.null-pointer-exception.10] line 102 Null pointer check: SUCCESS
+
+Terrain.java function java::Terrain.initFlags:()V
+[java::Terrain.initFlags:()V.array-create-negative-size.1] line 91 Array size should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.1] line 92 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.1] line 92 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.1] line 92 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.2] line 93 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.2] line 93 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.2] line 93 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.3] line 94 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.3] line 94 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.3] line 94 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.4] line 95 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.4] line 95 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.4] line 95 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.5] line 96 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.5] line 96 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.5] line 96 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.6] line 97 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.6] line 97 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.6] line 97 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.7] line 98 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.7] line 98 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.7] line 98 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.8] line 99 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.8] line 99 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.8] line 99 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.9] line 100 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.9] line 100 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.9] line 100 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.10] line 101 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.10] line 101 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.10] line 101 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.11] line 102 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.11] line 102 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.11] line 102 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.12] line 103 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.12] line 103 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.12] line 103 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.13] line 104 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.13] line 104 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.13] line 104 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.14] line 105 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.15] line 105 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.14] line 105 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.15] line 105 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.14] line 105 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.15] line 105 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.16] line 106 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.17] line 106 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.16] line 106 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.17] line 106 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.16] line 106 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.17] line 106 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.18] line 107 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.18] line 107 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.18] line 107 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.19] line 108 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.20] line 108 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.19] line 108 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.20] line 108 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.19] line 108 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.20] line 108 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.21] line 109 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.21] line 109 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.21] line 109 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.22] line 110 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.22] line 110 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.22] line 110 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.23] line 111 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.23] line 111 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.23] line 111 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.24] line 112 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.24] line 112 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.24] line 112 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.25] line 113 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.25] line 113 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.25] line 113 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.26] line 114 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.27] line 114 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.26] line 114 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.27] line 114 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.26] line 114 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.27] line 114 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.28] line 115 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.29] line 115 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.28] line 115 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.29] line 115 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.28] line 115 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.29] line 115 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.30] line 116 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.30] line 116 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.30] line 116 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.31] line 118 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.32] line 118 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.31] line 118 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.32] line 118 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.31] line 118 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.32] line 118 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.33] line 119 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.34] line 119 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.33] line 119 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.34] line 119 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.33] line 119 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.34] line 119 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.35] line 120 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.36] line 120 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.35] line 120 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.36] line 120 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.35] line 120 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.36] line 120 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.37] line 121 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.38] line 121 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.37] line 121 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.38] line 121 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.37] line 121 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.38] line 121 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.39] line 123 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.40] line 123 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.39] line 123 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.40] line 123 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.39] line 123 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.40] line 123 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.41] line 124 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.41] line 124 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.41] line 124 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.42] line 125 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.43] line 125 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.42] line 125 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.43] line 125 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.42] line 125 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.43] line 125 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.44] line 126 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.44] line 126 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.44] line 126 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.45] line 127 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.46] line 127 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.45] line 127 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.46] line 127 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.45] line 127 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.46] line 127 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.47] line 128 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.47] line 128 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.47] line 128 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.48] line 129 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.49] line 129 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.48] line 129 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.49] line 129 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.48] line 129 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.49] line 129 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.50] line 130 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.50] line 130 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.50] line 130 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.51] line 131 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.52] line 131 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.51] line 131 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.52] line 131 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.51] line 131 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.52] line 131 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.53] line 132 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.53] line 132 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.53] line 132 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.54] line 133 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.55] line 133 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.54] line 133 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.55] line 133 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.54] line 133 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.55] line 133 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.56] line 134 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.56] line 134 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.56] line 134 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.57] line 135 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.58] line 135 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.57] line 135 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.58] line 135 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.57] line 135 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.58] line 135 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.59] line 136 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.59] line 136 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.59] line 136 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.60] line 137 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.61] line 137 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.60] line 137 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.61] line 137 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.60] line 137 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.61] line 137 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.62] line 138 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.62] line 138 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.62] line 138 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.63] line 139 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.64] line 139 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.63] line 139 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.64] line 139 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.63] line 139 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.64] line 139 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.65] line 140 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-high.66] line 140 Array index should be < length: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.65] line 140 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.array-index-out-of-bounds-low.66] line 140 Array index should be >= 0: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.65] line 140 Null pointer check: SUCCESS
+[java::Terrain.initFlags:()V.null-pointer-exception.66] line 140 Null pointer check: SUCCESS
+
+java/lang/AssertionError.java function java::java.lang.AssertionError.<init>:()V
+[java::java.lang.AssertionError.<init>:()V.null-pointer-exception.1] line 49 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.1] line 473 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.2] line 474 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.3] line 475 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.4] line 476 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.5] line 477 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.6] line 478 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.7] line 479 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.8] line 480 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverNondetInitialize:()V
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.1] line 454 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.2] line 455 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.desiredAssertionStatus:()Z
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.1] line 421 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.2] line 428 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.3] line 429 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.4] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.5] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.6] line 432 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;
+[java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;.null-pointer-exception.1] line 191 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getName:()Ljava/lang/String;
+[java::java.lang.Class.getName:()Ljava/lang/String;.null-pointer-exception.1] line 158 Null pointer check: SUCCESS
+
+java/lang/Enum.java function java::java.lang.Enum.<init>:(Ljava/lang/String;I)V
+[java::java.lang.Enum.<init>:(Ljava/lang/String;I)V.null-pointer-exception.1] line 117 Null pointer check: SUCCESS
+[java::java.lang.Enum.<init>:(Ljava/lang/String;I)V.null-pointer-exception.2] line 118 Null pointer check: SUCCESS
+[java::java.lang.Enum.<init>:(Ljava/lang/String;I)V.null-pointer-exception.3] line 119 Null pointer check: SUCCESS
+
+java/lang/Error.java function java::java.lang.Error.<init>:()V
+[java::java.lang.Error.<init>:()V.null-pointer-exception.1] line 58 Null pointer check: SUCCESS
+
+java/lang/Object.java function java::java.lang.Object.<init>:()V
+[java::java.lang.Object.<init>:()V.null-pointer-exception.1] line 40 Null pointer check: SUCCESS
+
+java/lang/Throwable.java function java::java.lang.Throwable.<init>:()V
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.2] line 201 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.1] line 264 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.3] line 266 Null pointer check: SUCCESS
+
+** 0 of 576 failed (1 iterations)
+VERIFICATION SUCCESSFUL

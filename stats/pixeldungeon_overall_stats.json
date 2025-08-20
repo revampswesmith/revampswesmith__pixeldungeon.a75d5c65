@@ -1,0 +1,14 @@
+{
+    "benchmark": "pixeldungeon",
+    "passed_tests": [
+        "testConstructor",
+        "testIsPassable",
+        "testSet"
+    ],
+    "total_tests": 4,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/pixeldungeon/build/libs/pixeldungeon-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/pixeldungeon/stats",
+    "failed": [
+        "testDestroy"
+    ]
+}
